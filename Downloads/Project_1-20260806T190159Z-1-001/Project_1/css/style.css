@@ -1,0 +1,343 @@
+*{
+    padding :0;
+    margin:0;
+    box-sizing: boarder-box;
+  font-family: "Open Sans", sans-serif;
+}
+a{
+text-decoration: none;
+    display:inline-block;
+}
+ul,ol{
+    list-style: none;
+    padding: 0%;
+}
+h1,h2,h3,h4,h5,h6{
+    line-height: 0.8;
+}
+.container{
+    width: 1320px;
+    margin:0 auto;
+}
+/*-------Navbar start -----------*/
+#navbar{  
+   position:absolute;
+content: '';
+top: 0;
+left:0;
+z-index: 1;
+width: 100%;
+margin-top: 28px;
+
+}
+.nav_wrapper{
+    display: flex;
+    justify-content:space-between;
+    padding-top: 28px;
+}
+.nav_wrapper .logo{
+    width: 20%;
+    height: 100%;
+}
+.iteams{
+    width: 80%;
+    justify-content: flex-end;
+    display: flex;
+}
+.iteams ul{ 
+    display: flex;
+}
+
+.iteams ul li a
+{
+color: rgba(255, 255, 255, 1);
+font-weight: 600;
+font-size: 18px;
+margin-left: 30px;
+margin-right: 30px;
+}
+.iteams ul li a:hover{
+    transition: 0.5s all ease-in;
+    color: black;
+   
+}
+.iteams ul li :last-child a{ 
+margin-right: 0px;
+}
+/*-------Navbar End---------*/
+/*-------bannar start------*/
+#banner{
+  background: url('../images/banner.jpg');
+  background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 462px 0;
+    position: relative;
+}
+.bannar_details {
+    max-width: 970px;
+}
+.bannar_details p{
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    color:rgba(255, 193, 120, 1);
+    margin-top: 38px;
+}
+.bannar_details h1{
+    font-size: 96px;
+    color: white;
+    font-weight: 700;
+    line-height: 100px;  
+}
+.bannar_details h1 span{
+ font-size: 88px;
+font-weight: 400;
+line-height: 100px;
+color: white;
+display: block;
+}
+/*------------Banner End--------------*/
+/*------------about--------------*/
+#about{
+    background-color: black;
+    width: 100%;
+     padding-top: 286px;
+
+
+}
+.mother{
+    display: flex;
+    justify-content: space-between;
+       
+     
+}
+
+.text{
+    margin-left: 143px;
+    margin-top: 45px;
+}
+.text h5{
+    color: #FBD784;
+    font-size: 18px;
+    font-weight: 700;
+        text-transform: uppercase;
+          letter-spacing: 6px;
+    line-height: 100%;
+    
+}
+.text h1{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: 700;
+    max-width: 496px;
+    letter-spacing: 0%;
+    line-height: 87px;
+      text-transform: uppercase;
+    }
+
+.text p{
+     color: #FFFFFF;
+    font-weight: 600;
+    font-size: 14px;
+    max-width: 587px;
+     line-height: 32px;
+         letter-spacing: 0px;
+
+}
+.text  a {
+ font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 100px;
+    color: #FBD784;
+}
+
+ /*------------Others Section Start -------------->*/
+#others{
+    background: black;
+  padding-top: 295px ;
+}
+.others_img{
+    background: url(\../images/image\ 2\ 1.jpg);
+     background-size: cover;
+     display: block;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-top: 560px;
+    padding-bottom: 32px;
+    
+}
+.others_text{
+    text-align: center;
+}
+.others_text h5{
+     color: #FBD784;
+    font-size: 18px;
+    font-weight: 700;
+     text-transform: uppercase;
+     letter-spacing: 6px;
+     display: block;
+     padding-bottom: 13px;
+
+}
+.others_text h1{
+      font-size: 64px;
+    font-weight: 700;
+     letter-spacing: 0%;
+     line-height: normal;
+     color: #FFFFFF;
+     max-width: 932px;
+     text-align: center;
+     margin: 0 auto;
+}
+.others_text p{
+ color: #FFFFFF;
+    font-size: 15px;
+        font-weight: 400;
+     letter-spacing: 0%;
+     line-height: 32px;
+max-width: 893px;
+text-align: center;
+ margin: 0 auto;
+  text-transform: uppercase;
+}
+.others_text a{
+     color: #FBD784;
+    font-size: 18px;
+    font-weight: 700;
+     text-transform: uppercase;
+     letter-spacing: 1px;
+     line-height: normal;
+     padding-top: 26px;
+}
+
+ /*------------Others Section end -------------->*/
+#culture{
+  background: black;
+    width: 100%;
+     padding-top: 295px;
+}
+.mother_culture{
+display: flex;
+justify-content: space-between;
+       
+}
+
+.text_cul{
+    margin-right: 37px;
+    margin-top: 153px;
+}
+.text_cul h5{
+    color: #FBD784;
+    font-size: 18px;
+    font-weight: 700;
+        text-transform: uppercase;
+          letter-spacing: 6px;
+    line-height: 100%;
+   padding-bottom: 19px;
+    
+}
+.text_cul h1{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: 700;
+    max-width: 663px;
+    letter-spacing: 0%;
+      text-transform: uppercase;
+      line-height: normal;
+      padding-bottom: 19px;
+    }
+    .text_cul p{
+     color: #FFFFFF;
+    font-weight: 400;
+    font-size: 14px;
+    max-width: 587px;
+     line-height: 32px;
+         letter-spacing: 0%;
+            text-transform: uppercase;
+
+}
+.text_cul  a {
+ font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 100px;
+    color: #FBD784;
+    padding-bottom: 154px;
+}
+ /*------------cultureEnd -------------->*/
+  /*------------Footer Start-------------*/
+  #footer{
+ 
+   background: black;
+  }
+  .footer_nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .f_left_nav{
+    display: flex;
+    align-items: center;
+  }
+   .f_left_nav a{
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: -0.3px;
+   }
+     .f_left_nav  .button{
+        width: 235px;
+        height: 60px;
+     background-color: #FFA343;
+        margin-left: 19px;
+border-radius: 10px;
+     }
+         .f_left_nav  .button p{
+            padding: 18px 67px;
+            color: black;
+            font-weight: 700;
+            font-size: 17px;
+         }
+  .f_content {
+    display: flex;
+  }    
+  .terms h2{
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    line-height: 49px;
+  }  
+  .terms p{
+     color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 400;
+       letter-spacing: -0.2px;
+  }
+  .service
+  {
+    color: #FFD1A0;
+     font-size: 20px;
+    font-weight: 700;
+       letter-spacing: -0.23px;
+  }
+    .about
+  {
+    color: #FFD1A0;
+     font-size: 20px;
+    font-weight: 700;
+       letter-spacing: -0.23px;
+  }
+   .help
+  {
+    color: #FFD1A0;
+     font-size: 20px;
+    font-weight: 700;
+       letter-spacing: -0.23px;
+  }
+
